@@ -1,4 +1,4 @@
-# Hi, I'm Ashish 👋  
+# Hi, I'm Rudra👋  
 
 Full-Stack Developer | MERN | Exploring AI Agents with LangChain
 
